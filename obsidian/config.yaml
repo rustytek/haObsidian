@@ -1,0 +1,39 @@
+name: "Obsidian"
+description: "Obsidian knowledge base running in your browser via KasmVNC. Your second brain, self-hosted on Home Assistant."
+version: "1.12.7"
+slug: "obsidian"
+url: "https://github.com/rustytek/haObsidian"
+arch:
+  - amd64
+startup: application
+boot: auto
+init: false
+ingress: false
+panel_icon: "mdi:notebook-edit"
+ports:
+  3000/tcp: 3000
+  3001/tcp: 3001
+ports_description:
+  3000/tcp: "Obsidian HTTP Web UI"
+  3001/tcp: "Obsidian HTTPS Web UI"
+map:
+  - type: share
+    read_only: false
+  - type: ssl
+    read_only: true
+  - type: addon_config
+    read_only: false
+environment:
+  PUID: "0"
+  PGID: "0"
+options:
+  TZ: "America/Los_Angeles"
+  CUSTOM_USER: ""
+  PASSWORD: ""
+schema:
+  TZ: str
+  CUSTOM_USER: "str?"
+  PASSWORD: "password?"
+image: "lscr.io/linuxserver/obsidian"
+stage: experimental
+backup: cold

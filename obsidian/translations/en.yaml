@@ -1,0 +1,19 @@
+configuration:
+  TZ:
+    name: Timezone
+    description: >-
+      Your timezone (e.g. America/Los_Angeles, America/Boise, UTC).
+      Used to display correct timestamps in Obsidian.
+  CUSTOM_USER:
+    name: Username
+    description: >-
+      Optional username for KasmVNC web authentication.
+      Leave blank to disable authentication (only safe on Tailscale/LAN).
+  PASSWORD:
+    name: Password
+    description: >-
+      Optional password for KasmVNC web authentication.
+      Required if a username is set.
+network:
+  3000/tcp: "Obsidian HTTP Web UI"
+  3001/tcp: "Obsidian HTTPS Web UI (recommended)"
