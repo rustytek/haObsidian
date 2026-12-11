@@ -4,6 +4,6 @@
 
 Run Obsidian.md as a self-hosted web app on your Home Assistant OS instance.
 
-Access your second brain from any browser on your local network or via Tailscale.
+Access your second brain from a browser on a trusted network.
 
-See the [documentation](DOCS.md) for setup instructions and configuration options.
+**Experimental:** the current packaging does not reliably wire the displayed username/password options into the upstream image. Treat the interface as unauthenticated and read the [documentation](DOCS.md) before exposing any ports or storing important notes.
